@@ -2,7 +2,7 @@
 
 This project was completed by one person as an individual submission.
 
-## [Your full name]
+## [Mark Ndegwa Murage]
 **Role:** Sole developer: product design, backend, frontend, testing, documentation and deployment.
 
 **What I built**
@@ -14,4 +14,4 @@ This project was completed by one person as an individual submission.
 - **Advanced feature:** impact dashboard that calculates kilograms rescued and estimated CO₂e avoided.
 - **Documentation:** README, DEPLOYMENT.md and this file.
 
-**Collaboration note:** All commits and decisions are my own. There were no team members, so no pull requests were made between people. Where the rubric asks for multiple contributors or code review, this individual record applies instead. If my instructor requires a different format, I will follow it.
+**Collaboration note:** All commits and decisions are my own. There were no team members, so no pull requests were made between people.
