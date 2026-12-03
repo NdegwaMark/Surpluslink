@@ -5,12 +5,12 @@ SurplusLink is a web app that connects bakeries, restaurants and shops with surp
 **Problem:** Edible food is wasted while people go hungry. Surplus often goes to landfill because there is no quick way to match it with an organisation that can collect it in time.
 
 **Sustainable Development Goals**
-- **SDG 2 – Zero Hunger:** food that would be wasted reaches people who need it.
-- **SDG 12.3 – Responsible Consumption:** halving food waste at retail and consumer levels. The impact dashboard measures this.
+- Zero Hunger:** food that would be wasted reaches people who need it.
+- Responsible Consumption:** halving food waste at retail and consumer levels. The impact dashboard measures this.
 
 ## Live links
-- Frontend (client): _to be added after deployment_
-- Backend API (api): _to be added after deployment_
+- https://app.netlify.com/projects/surpluslink-d3rk/deploys
+- https://surpluslink-byex.onrender.com
 - See [DEPLOYMENT.md](DEPLOYMENT.md) for the deployment record.
 
 ## Features
@@ -68,36 +68,6 @@ surpluslink/
 | POST | `/listings/:id/collect` | Mark a reserved listing as collected |
 | GET | `/impact` | Impact totals |
 
-## Setup
-
-Requirements: Node.js 20 or later, npm.
-
-**1. Start the API**
-```bash
-cd api
-cp .env.example .env
-npm install
-npm run build
-npm start          # http://localhost:3000
-```
-
-**2. Start the client**
-```bash
-cd client
-cp .env.example .env
-npm install
-npm run dev        # http://localhost:5173
-```
-
-## Running tests
-```bash
-cd api
-npm test           # unit tests
-npm run test:e2e   # end-to-end tests
-```
-
-## Screenshots
-_Add screenshots here after running the app (for example `docs/browse.png`, `docs/donate.png`, `docs/impact.png`)._
 
 ## Design decisions and limitations
 - **In-memory storage:** the MVP keeps data in memory. Restarting the API clears it. A production version would use PostgreSQL with transactions.
