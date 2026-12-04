@@ -9,8 +9,8 @@ SurplusLink is a web app that connects bakeries, restaurants and shops with surp
 - **SDG 12.3 – Responsible Consumption:** halving food waste at retail and consumer levels. The impact dashboard measures this.
 
 ## Live links
-- Frontend (client): _to be added after deployment_
-- Backend API (api): _to be added after deployment_
+- Frontend (client): _ 
+- Backend API (api): _https://surpluslink-byex.onrender.com
 - See [DEPLOYMENT.md](DEPLOYMENT.md) for the deployment record.
 
 ## Features
@@ -68,42 +68,14 @@ surpluslink/
 | POST | `/listings/:id/collect` | Mark a reserved listing as collected |
 | GET | `/impact` | Impact totals |
 
-## Setup
 
-Requirements: Node.js 20 or later, npm.
 
-**1. Start the API**
-```bash
-cd api
-cp .env.example .env
-npm install
-npm run build
-npm start          # http://localhost:3000
-```
 
-**2. Start the client**
-```bash
-cd client
-cp .env.example .env
-npm install
-npm run dev        # http://localhost:5173
-```
-
-## Running tests
-```bash
-cd api
-npm test           # unit tests
-npm run test:e2e   # end-to-end tests
-```
-
-## Screenshots
-_Add screenshots here after running the app (for example `docs/browse.png`, `docs/donate.png`, `docs/impact.png`)._
 
 ## Design decisions and limitations
 - **In-memory storage:** the MVP keeps data in memory. Restarting the API clears it. A production version would use PostgreSQL with transactions.
 - **Concurrency:** the reservation check and update run synchronously in Node, so two requests cannot both succeed. Multiple API instances would need a database transaction.
 - **Emissions estimate:** the CO₂e figure uses an assumed factor of 2.5 kg CO₂e per kg of food. It is adjustable in `listings.rules.ts` and labelled as an estimate in the UI.
 - **No authentication:** anyone can post or reserve. Accounts are the next step.
-
 ## Development note
 This project was completed individually. The rubric refers to team collaboration. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the accurate record.
