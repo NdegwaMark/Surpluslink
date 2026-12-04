@@ -14,4 +14,4 @@ This project was completed by one person as an individual submission.
 - **Advanced feature:** impact dashboard that calculates kilograms rescued and estimated CO₂e avoided.
 - **Documentation:** README, DEPLOYMENT.md and this file.
 
-**Collaboration note:** All commits and decisions are my own. There were no team members, so no pull requests were made between people.
+**Collaboration note:** All commits and decisions are my own.
