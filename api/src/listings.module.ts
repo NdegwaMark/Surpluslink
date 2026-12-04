@@ -4,7 +4,7 @@ import { ListingsController } from './listings.controller';
 import { ListingsService } from './listings.service';
 
 @Module({
-  controllers: [ListingsController, ImpactController],
+  controllers: [ListingsController, impactController],
   providers: [ListingsService],
 })
 export class ListingsModule {}
