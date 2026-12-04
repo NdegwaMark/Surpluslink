@@ -9,7 +9,7 @@
 ## Environment variables
 | Service | Variable | Value |
 |---|---|---|
-| API | `CORS_ORIGIN` | |
+| API | `CORS_ORIGIN` |https://surpluslink-byex.onrender.com |
 | API | `PORT` |  |
 | Client | `VITE_API_URL` |VITE_API_URL=http://localhost:3000  |
 
