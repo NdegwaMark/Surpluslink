@@ -74,6 +74,7 @@ surpluslink/
 - **Concurrency:** the reservation check and update run synchronously in Node, so two requests cannot both succeed. Multiple API instances would need a database transaction.
 - **Emissions estimate:** the CO₂e figure uses an assumed factor of 2.5 kg CO₂e per kg of food. It is adjustable in `listings.rules.ts` and labelled as an estimate in the UI.
 - **No authentication:** anyone can post or reserve. Accounts are the next step.
+- **Impaired reach;** does not reach those in need that are not connected to an organisation or lack mobile phones and internet access.
 
 ## Development note
 This project was completed individually. The rubric refers to team collaboration. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the accurate record.
