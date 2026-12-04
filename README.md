@@ -76,5 +76,6 @@ surpluslink/
 - **No authentication:** anyone can post or reserve. Accounts are the next step.
 - **Impaired reach;** does not reach those in need that are not connected to an organisation or lack mobile phones and internet access.
 
+
 ## Development note
 This project was completed individually. The rubric refers to team collaboration. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the accurate record.
