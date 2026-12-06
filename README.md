@@ -67,7 +67,53 @@ surpluslink/
 | POST | `/listings/:id/reserve` | Reserve a listing, body `{ "recipient": "..." }` |
 | POST | `/listings/:id/collect` | Mark a reserved listing as collected |
 | GET | `/impact` | Impact totals |
+## API endpoints
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/listings` | Open listings (available and not expired) |
+| POST | `/listings` | Create a listing |
+| POST | `/listings/:id/reserve` | Reserve a listing, body `{ "recipient": "..." }` |
+| POST | `/listings/:id/collect` | Mark a reserved listing as collected |
+| GET | `/impact` | Impact totals |
 
+## Setup
+
+Requirements: Node.js 20 or later, npm.
+
+**1. Start the API**
+```bash
+cd api
+cp .env.example .env
+npm install
+npm run build
+npm start          # http://localhost:3000
+```
+
+**2. Start the client**
+```bash
+cd client
+cp .env.example .env
+npm install
+npm run dev        # http://localhost:5173
+```
+
+## Running tests
+```bash
+cd api
+npm test           # unit tests
+npm run test:e2e   # end-to-end tests
+**How to capture them:**
+1. Start the API and client (see Setup), then open `http://localhost:5173`.
+2. Post one listing from the Donate tab, reserve it from the Find food tab, and collect it through the API so the impact figures are not zero.
+3. Take a screenshot of each tab at full browser width (on Windows, press Win + Shift + S).
+4. Save the files as `docs/browse.png`, `docs/donate.png` and `docs/impact.png` inside the repository.
+5. Also capture the phone layout (browser developer tools → device toolbar) and add it as `docs/mobile-browse.png` if you want to show responsiveness.
+
+## Design decisions and limitations
+- **In-memory storage:** the MVP keeps data in memory. Restarting the API clears it. A production version would use PostgreSQL with transactions.
+- **Concurrency:** the reservation check and update run synchronously in Node, so two requests cannot both succeed. Multiple API instances would need a database transaction.
+- **Emissions estimate:** the CO₂e figure uses an assumed factor of 2.5 kg CO₂e per kg of food. It is adjustable in `listings.rules.ts` and labelled as an estimate in the UI.
+- **No authentication:** anyone can post or reserve. Accounts are the next step.
 
 
 
