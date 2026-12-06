@@ -1,4 +1,4 @@
-Test suite
+Test suite.md
 # SurplusLink: Test Coverage
 
 This document explains the test suite for the SurplusLink API: what is tested, why, and how to run it. It is kept separate from the code repository.
