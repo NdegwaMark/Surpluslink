@@ -9,7 +9,7 @@ SurplusLink is a web app that connects bakeries, restaurants and shops with surp
 - **SDG 12.3 – Responsible Consumption:** halving food waste at retail and consumer levels. The impact dashboard measures this.
 
 ## Live links
-- Frontend (client): 	surpluslink-urkg.d3rk.netlify.app/ 
+- Frontend (client):_https://surpluslink-d3rk.netlify.app/
 - Backend API (api): _https://surpluslink-byex.onrender.com
 - See [DEPLOYMENT.md](DEPLOYMENT.md) for the deployment record.
 
